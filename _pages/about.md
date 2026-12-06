@@ -17,4 +17,4 @@ Before Harvard, I earned my **B.S. and M.S. in EECS at UC Berkeley**, where I wa
 
 You can reach me at **zollrachelsara -at- gmail dot com**.
 
-Outside of engineering, I enjoy backpacking, cooking with friends, and watercolor painting.
+Outside of engineering, I enjoy backpacking, cooking with friends, watercolor painting, and [tomfoolery](https://houseoffolly.github.io/#top).
